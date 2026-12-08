@@ -12,7 +12,6 @@ int main() {
     long total = 0;
 
     while (scanf("%49s", input) == 1) {
-        printf("%c", temp[0]);
         counter = 0;
         len = strlen(input);
 
@@ -46,8 +45,9 @@ int main() {
         }
 
         total += counter;
-        printf("%d, %ld\n", counter, total);
     }
+
+    printf("%ld\n", total);
 
     return 0;
 }
